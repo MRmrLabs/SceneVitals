@@ -1,0 +1,19 @@
+{
+    "name": "SceneVitals.Tests.Runtime",
+    "rootNamespace": "SceneVitals.Tests",
+    "references": [
+        "SceneVitals.Runtime",
+        "UnityEngine.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

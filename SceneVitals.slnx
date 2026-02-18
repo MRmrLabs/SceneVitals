@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SceneVitals.Core/SceneVitals.Core.csproj" />
+  <Project Path="SceneVitals.Playground/SceneVitals.Playground.csproj" />
+  <Project Path="SceneVitals.Tests/SceneVitals.Tests.csproj" />
+</Solution>

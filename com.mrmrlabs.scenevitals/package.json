@@ -1,0 +1,19 @@
+{
+  "name": "com.mrmrlabs.scenevitals",
+  "version": "1.0.0",
+  "displayName": "SceneVitals",
+  "description": "Scene performance analysis tool for Unity.",
+  "unity": "2022.3",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://github.com/MRmrLabs/SceneVitals",
+  "changelogUrl": "https://github.com/MRmrLabs/SceneVitals/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/MRmrLabs/SceneVitals/blob/main/LICENSE.md",
+  "dependencies": {},
+  "keywords": ["performance", "profiling", "scene", "optimization"],
+  "author": {
+    "name": "MRmrLabs",
+    "email": "you@example.com",
+    "url": "https://github.com/MRmrLabs"
+  },
+  "type": "tool"
+}

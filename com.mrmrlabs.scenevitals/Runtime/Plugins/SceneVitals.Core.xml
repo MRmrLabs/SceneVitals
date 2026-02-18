@@ -1,0 +1,26 @@
+<doc>
+  <assembly><name>SceneVitals.Core</name></assembly>
+  <members>
+    <member name="T:SceneVitals.Core.SceneVitalsEngine">
+      <summary>Entry point for scene analysis. Call Analyze() with a snapshot, target and preset name.</summary>
+    </member>
+    <member name="T:SceneVitals.Core.Models.SceneSnapshot">
+      <summary>Immutable capture of a scene state. Build via SceneSnapshotBuilder in Unity or manually in tests.</summary>
+    </member>
+    <member name="T:SceneVitals.Core.Scoring.ISceneRule">
+      <summary>Implement this to create a custom analysis rule. Register the rule ID in PresetBuilder.</summary>
+    </member>
+    <member name="T:SceneVitals.Core.Presets.PresetStorage">
+      <summary>Central registry of all presets. Call Initialize() once at startup. Call Reset() between tests.</summary>
+    </member>
+    <member name="T:SceneVitals.Core.Presets.PresetFactory">
+      <summary>Creates a default PresetDefinition with all standard rules for a given target profile.</summary>
+    </member>
+    <member name="T:SceneVitals.Core.Scoring.SceneLimits">
+      <summary>All numeric thresholds used by built-in rules. Override via custom rules for project-specific limits.</summary>
+    </member>
+    <member name="T:SceneVitals.Core.Scoring.PenaltyCalculator">
+      <summary>Converts IssueSeverity + weight into a score penalty. Shared between DefaultScoreCalculator and SceneScorer.</summary>
+    </member>
+  </members>
+</doc>
